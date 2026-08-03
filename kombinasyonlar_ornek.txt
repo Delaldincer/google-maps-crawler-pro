@@ -1,0 +1,9 @@
+# Google Maps Crawler - Örnek Arama Kombinasyonları
+# Format: anahtar_kelime, konum
+# '#' ile başlayan satırlar yorum olarak atlanır
+
+restoran, İstanbul Kadıköy
+kuaför, Ankara Çankaya
+eczane, İzmir Bornova
+kafe, Bursa Nilüfer
+oto tamir, Antalya Muratpaşa
